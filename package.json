@@ -1,0 +1,13 @@
+{
+  "name": "kepco-task-request",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vercel 배포용 루트 패키지 (api/ 함수가 사용하는 의존성)",
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0",
+    "zod": "^3.23.8"
+  },
+  "engines": { "node": ">=20" }
+}
